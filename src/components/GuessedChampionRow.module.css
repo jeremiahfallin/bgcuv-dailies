@@ -1,0 +1,182 @@
+.row {
+  display: grid;
+  grid-template-columns: 1.3fr repeat(6, 1fr) 1.2fr 1.5fr repeat(5, 1fr);
+  gap: 10px;
+  width: 100%;
+  min-width: 1400px;
+  align-items: stretch;
+  animation: slideIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.cellName {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 10px 14px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+  min-height: 52px;
+}
+
+.nameLabel {
+  font-size: 0.95rem;
+  font-weight: 750;
+  color: #ffffff;
+}
+
+.titleLabel {
+  font-size: 0.75rem;
+  color: #64748b;
+  text-transform: capitalize;
+  margin-top: 2px;
+}
+
+.cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 8px;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 0.88rem;
+  font-weight: 600;
+  min-height: 52px;
+  transition: all 0.2s ease;
+  color: #ffffff;
+  border: 1px solid transparent;
+}
+
+.roleCell {
+  padding: 4px;
+}
+
+.arrow {
+  font-size: 1rem;
+  line-height: 1;
+}
+
+/* Status colors (HSL custom gradient details) */
+.correct {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.15);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.partial {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  box-shadow: 0 4px 12px rgba(245, 158, 11, 0.15);
+  border: 1px solid rgba(245, 158, 11, 0.2);
+}
+
+.incorrect {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #cbd5e1;
+}
+
+/* Class Roles Badges */
+.roleBadge {
+  font-size: 0.7rem;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  padding: 4px 8px;
+  border-radius: 6px;
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+.noneBadge {
+  font-size: 0.8rem;
+  color: #64748b;
+  font-weight: 500;
+}
+
+/* Role Type Colors */
+.fighter { background-color: #f97316; }
+.mage { background-color: #3b82f6; }
+.assassin { background-color: #ef4444; }
+.tank { background-color: #10b981; }
+.marksman { background-color: #d97706; }
+.support { background-color: #ec4899; }
+
+/* Light Mode Overrides */
+@media (prefers-color-scheme: light) {
+  .cellName {
+    background: #ffffff;
+    border-color: rgba(0, 0, 0, 0.08);
+  }
+
+  .nameLabel {
+    color: #0f172a;
+  }
+
+  .titleLabel {
+    color: #94a3b8;
+  }
+
+  .incorrect {
+    background: rgba(0, 0, 0, 0.02);
+    border-color: rgba(0, 0, 0, 0.06);
+    color: #475569;
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .cell {
+    font-size: 0.75rem;
+    padding: 6px 4px;
+    border-radius: 8px;
+  }
+
+  .cellName {
+    padding: 6px 8px;
+    border-radius: 8px;
+  }
+
+  .nameLabel {
+    font-size: 0.8rem;
+  }
+
+  .roleBadge {
+    font-size: 0.65rem;
+    padding: 2px 4px;
+  }
+
+  .arrow {
+    font-size: 0.85rem;
+  }
+}
+
+.dateText {
+  white-space: nowrap;
+}
+
+.actorText {
+  font-size: 0.82rem;
+  word-break: break-word;
+}
+
+.designerText {
+  font-size: 0.8rem;
+  word-break: break-word;
+  line-height: 1.2;
+}

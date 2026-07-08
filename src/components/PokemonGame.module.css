@@ -1,0 +1,431 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 100%;
+}
+
+.loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 0;
+  gap: 16px;
+  color: #94a3b8;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid rgba(255, 255, 255, 0.05);
+  border-top-color: #8b5cf6;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.dashboardHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background: rgba(255, 255, 255, 0.01);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.02);
+}
+
+.statusPanel {
+  display: flex;
+  gap: 16px;
+}
+
+.statBox {
+  display: flex;
+  flex-direction: column;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 8px 16px;
+  border-radius: 12px;
+  min-width: 110px;
+}
+
+.statLabel {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #64748b;
+}
+
+.statVal {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.actionRow {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  width: 100%;
+}
+
+.resetRow {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.giveUpBtn {
+  background: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  color: #ef4444;
+  padding: 14px 24px;
+  border-radius: 16px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.giveUpBtn:hover {
+  background: rgba(239, 68, 68, 0.15);
+  border-color: rgba(239, 68, 68, 0.4);
+}
+
+.playAgainBtn,
+.modalResetBtn {
+  background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+  color: white;
+  border: none;
+  padding: 14px 32px;
+  border-radius: 16px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 14px rgba(124, 58, 237, 0.3);
+}
+
+.playAgainBtn:hover,
+.modalResetBtn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(124, 58, 237, 0.4);
+}
+
+.gridContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  overflow-x: auto;
+  padding-bottom: 12px;
+}
+
+.tableWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 960px;
+}
+
+.gridHeader {
+  display: grid;
+  grid-template-columns: 1.3fr repeat(8, 1fr) 1.2fr;
+  gap: 10px;
+  padding: 0 14px;
+}
+
+.headerLabel {
+  font-size: 0.72rem;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #64748b;
+  text-align: center;
+}
+
+.headerLabel:first-child {
+  text-align: left;
+}
+
+.historyList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 480px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-right: 4px;
+}
+
+/* Custom Scrollbar for list and history */
+.historyList::-webkit-scrollbar,
+.list::-webkit-scrollbar {
+  width: 6px;
+}
+.historyList::-webkit-scrollbar-track,
+.list::-webkit-scrollbar-track {
+  background: transparent;
+}
+.historyList::-webkit-scrollbar-thumb,
+.list::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+}
+.historyList::-webkit-scrollbar-thumb:hover,
+.list::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.startBanner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 24px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.01);
+  border: 1px dashed rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+.bannerText {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #e2e8f0;
+  margin-bottom: 6px;
+  z-index: 1;
+}
+
+.bannerSubtext {
+  font-size: 0.85rem;
+  color: #64748b;
+  z-index: 1;
+}
+
+.pokeballBackground {
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  opacity: 0.02;
+  background: radial-gradient(circle, #ffffff 40%, transparent 40%),
+              linear-gradient(to bottom, #ffffff 45%, transparent 45%, transparent 55%, #ffffff 55%);
+  border: 12px solid #ffffff;
+  border-radius: 50%;
+}
+
+/* Modal victory layout */
+.modalContent {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.targetProfile {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 16px;
+  border-radius: 16px;
+}
+
+.targetImageMock {
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mockBall {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 3px solid #ffffff;
+  background: linear-gradient(to bottom, #ef4444 50%, #ffffff 50%);
+  position: relative;
+}
+
+.mockBall::after {
+  content: "";
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background: #ffffff;
+  border: 2px solid #1e293b;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.targetInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.targetId {
+  font-family: var(--font-geist-mono);
+  font-size: 0.8rem;
+  color: #64748b;
+}
+
+.targetName {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.targetTypes {
+  display: flex;
+  gap: 6px;
+}
+
+.typeBadge {
+  font-size: 0.72rem;
+  font-weight: 750;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 6px;
+  color: #ffffff;
+}
+
+.targetStats {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.01);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.statLine {
+  font-size: 0.92rem;
+  color: #cbd5e1;
+}
+
+/* Pokemon Type Backgrounds */
+.grass { background-color: #10b981; }
+.poison { background-color: #a855f7; }
+.fire { background-color: #f97316; }
+.water { background-color: #3b82f6; }
+.flying { background-color: #818cf8; }
+.bug { background-color: #84cc16; }
+.normal { background-color: #94a3b8; }
+.electric { background-color: #eab308; }
+.ground { background-color: #ca8a04; }
+.fairy { background-color: #ec4899; }
+.rock { background-color: #78350f; }
+.fighting { background-color: #dc2626; }
+.psychic { background-color: #db2777; }
+.ice { background-color: #06b6d4; }
+.dragon { background-color: #4f46e5; }
+.ghost { background-color: #6d28d9; }
+.steel { background-color: #475569; }
+.dark { background-color: #1e293b; }
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .dashboardHeader {
+    padding: 16px;
+    gap: 14px;
+  }
+
+  .statusPanel {
+    justify-content: space-between;
+  }
+
+  .statBox {
+    flex-grow: 1;
+    min-width: 0;
+  }
+
+  .actionRow {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .headerLabel {
+    font-size: 0.62rem;
+    letter-spacing: 0.02em;
+  }
+}
+
+/* Light Mode Overrides */
+@media (prefers-color-scheme: light) {
+  .dashboardHeader {
+    background: #ffffff;
+    border-color: rgba(0, 0, 0, 0.08);
+  }
+
+  .statBox {
+    background: rgba(0, 0, 0, 0.02);
+    border-color: rgba(0, 0, 0, 0.06);
+  }
+
+  .statVal {
+    color: #0f172a;
+  }
+
+  .giveUpBtn {
+    background: rgba(239, 68, 68, 0.04);
+    border-color: rgba(239, 68, 68, 0.15);
+  }
+
+  .startBanner {
+    background: rgba(0, 0, 0, 0.01);
+    border-color: rgba(0, 0, 0, 0.08);
+  }
+
+  .bannerText {
+    color: #1e293b;
+  }
+
+  .bannerSubtext {
+    color: #64748b;
+  }
+
+  .pokeballBackground {
+    opacity: 0.05;
+    background: radial-gradient(circle, #000000 40%, transparent 40%),
+                linear-gradient(to bottom, #000000 45%, transparent 45%, transparent 55%, #000000 55%);
+    border-color: #000000;
+  }
+
+  .targetProfile {
+    background: rgba(0, 0, 0, 0.02);
+    border-color: rgba(0, 0, 0, 0.06);
+  }
+
+  .targetName {
+    color: #0f172a;
+  }
+
+  .targetStats {
+    background: rgba(0, 0, 0, 0.01);
+    border-color: rgba(0, 0, 0, 0.04);
+  }
+
+  .statLine {
+    color: #334155;
+  }
+}

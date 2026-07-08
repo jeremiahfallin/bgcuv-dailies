@@ -1,0 +1,179 @@
+.row {
+  display: grid;
+  grid-template-columns: 1.3fr repeat(8, 1fr) 1.2fr;
+  gap: 10px;
+  width: 100%;
+  min-width: 960px;
+  align-items: stretch;
+  animation: slideIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.cellName {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 10px 14px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+  min-height: 52px;
+}
+
+.idLabel {
+  font-family: var(--font-geist-mono);
+  font-size: 0.75rem;
+  color: #64748b;
+  margin-bottom: 2px;
+}
+
+.nameLabel {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 8px;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 0.88rem;
+  font-weight: 600;
+  min-height: 52px;
+  transition: all 0.2s ease;
+  color: #ffffff;
+  border: 1px solid transparent;
+}
+
+.typeCell {
+  padding: 4px;
+}
+
+.arrow {
+  font-size: 1rem;
+  line-height: 1;
+}
+
+/* Status colors (vibrant, tailored HSL gradients for premium design) */
+.correct {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.15);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.partial {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  box-shadow: 0 4px 12px rgba(245, 158, 11, 0.15);
+  border: 1px solid rgba(245, 158, 11, 0.2);
+}
+
+.incorrect {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #cbd5e1;
+}
+
+/* Pokemon Type Badges in cell */
+.typeBadge {
+  font-size: 0.72rem;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  padding: 4px 8px;
+  border-radius: 6px;
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+.noneBadge {
+  font-size: 0.8rem;
+  color: #64748b;
+  font-weight: 500;
+}
+
+/* Pokemon Type Colors */
+.grass { background-color: #10b981; }
+.poison { background-color: #a855f7; }
+.fire { background-color: #f97316; }
+.water { background-color: #3b82f6; }
+.flying { background-color: #818cf8; }
+.bug { background-color: #84cc16; }
+.normal { background-color: #94a3b8; }
+.electric { background-color: #eab308; }
+.ground { background-color: #ca8a04; }
+.fairy { background-color: #ec4899; }
+.rock { background-color: #78350f; }
+.fighting { background-color: #dc2626; }
+.psychic { background-color: #db2777; }
+.ice { background-color: #06b6d4; }
+.dragon { background-color: #4f46e5; }
+.ghost { background-color: #6d28d9; }
+.steel { background-color: #475569; }
+.dark { background-color: #1e293b; }
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .cell {
+    font-size: 0.75rem;
+    padding: 6px 4px;
+    border-radius: 8px;
+  }
+
+  .cellName {
+    padding: 6px 8px;
+    border-radius: 8px;
+  }
+
+  .nameLabel {
+    font-size: 0.8rem;
+  }
+
+  .typeBadge {
+    font-size: 0.65rem;
+    padding: 2px 4px;
+  }
+
+  .arrow {
+    font-size: 0.85rem;
+  }
+}
+
+/* Light Mode Overrides */
+@media (prefers-color-scheme: light) {
+  .cellName {
+    background: #ffffff;
+    border-color: rgba(0, 0, 0, 0.08);
+  }
+
+  .nameLabel {
+    color: #0f172a;
+  }
+
+  .idLabel {
+    color: #94a3b8;
+  }
+
+  .incorrect {
+    background: rgba(0, 0, 0, 0.02);
+    border-color: rgba(0, 0, 0, 0.06);
+    color: #475569;
+  }
+}
