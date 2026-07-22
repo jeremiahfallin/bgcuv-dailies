@@ -1,7 +1,7 @@
 'use client';
 
 import dynamic from 'next/dynamic';
-import styles from './LolConnections.module.css';
+import styles from './ConnectionsGame.module.css';
 
 // The board's puzzle seed depends on the player's current date (daily mode) or
 // randomness (practice mode), so it must render client-side only to keep the

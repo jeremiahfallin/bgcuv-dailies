@@ -5,19 +5,65 @@ import { Champion, championData } from '@/data/champions';
 import { ChampionSearch } from './ChampionSearch';
 import { GuessedChampionRow } from './GuessedChampionRow';
 import { DialogModal } from './ui/DialogModal';
+import { getItem, setItem, removeItem } from '@/lib/storage';
 import styles from './ChampionGame.module.css';
+
+const STORAGE_KEY = 'bgcuv:lolwordle:current';
+
+interface SavedChampionGameState {
+  targetId: string;
+  guessIds: string[];
+  gameStatus: 'playing' | 'won' | 'lost';
+  modalOpen: boolean;
+}
 
 function randomChampion(): Champion {
   return championData[Math.floor(Math.random() * championData.length)];
 }
 
 export default function ChampionGameBoard() {
-  const [target, setTarget] = React.useState<Champion>(randomChampion);
-  const [guesses, setGuesses] = React.useState<Champion[]>([]);
-  const [gameStatus, setGameStatus] = React.useState<'playing' | 'won' | 'lost'>('playing');
-  const [modalOpen, setModalOpen] = React.useState(false);
+  const [target, setTarget] = React.useState<Champion>(() => {
+    const saved = getItem<SavedChampionGameState | null>(STORAGE_KEY, null);
+    if (saved && saved.targetId) {
+      const found = championData.find((c) => c.id === saved.targetId);
+      if (found) return found;
+    }
+    return randomChampion();
+  });
+
+  const [guesses, setGuesses] = React.useState<Champion[]>(() => {
+    const saved = getItem<SavedChampionGameState | null>(STORAGE_KEY, null);
+    if (saved && saved.guessIds) {
+      return saved.guessIds
+        .map((id) => championData.find((c) => c.id === id))
+        .filter((c): c is Champion => Boolean(c));
+    }
+    return [];
+  });
+
+  const [gameStatus, setGameStatus] = React.useState<'playing' | 'won' | 'lost'>(() => {
+    const saved = getItem<SavedChampionGameState | null>(STORAGE_KEY, null);
+    return saved?.gameStatus ?? 'playing';
+  });
+
+  const [modalOpen, setModalOpen] = React.useState<boolean>(() => {
+    const saved = getItem<SavedChampionGameState | null>(STORAGE_KEY, null);
+    return saved?.modalOpen ?? false;
+  });
+
+  // Save game state to localStorage whenever target, guesses, status, or modalOpen changes
+  React.useEffect(() => {
+    const savedState: SavedChampionGameState = {
+      targetId: target.id,
+      guessIds: guesses.map((g) => g.id),
+      gameStatus,
+      modalOpen,
+    };
+    setItem(STORAGE_KEY, savedState);
+  }, [target.id, guesses, gameStatus, modalOpen]);
 
   const startNewGame = () => {
+    removeItem(STORAGE_KEY);
     setTarget(randomChampion());
     setGuesses([]);
     setGameStatus('playing');

@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     template: "%s | bgcuv.bet",
   },
   description:
-    "Daily-style guessing games for Pokémon and League of Legends fans: PokéWordle, LoLWordle, and LoL Connections.",
+    "Daily-style guessing games for Pokémon and League of Legends fans: PokéWordle, LoLWordle, LoL Connections, and Poké Connections.",
 };
 
 export default function RootLayout({

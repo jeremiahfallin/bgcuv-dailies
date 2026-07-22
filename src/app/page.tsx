@@ -81,6 +81,49 @@ export default function Home() {
             </Link>
           </div>
         </div>
+
+        {/* Game Card: Poké Connections */}
+        <div className={styles.card}>
+          <div className={`${styles.cardVisual} ${styles.pokemonVisual}`}>
+            <span className={styles.nerdleIcon}>🧩</span>
+          </div>
+          <div className={styles.cardContent}>
+            <div className={styles.tags}>
+              <span className={styles.tag}>Daily Puzzle</span>
+              <span className={styles.tag}>4 Secret Groups</span>
+              <span className={styles.tag}>1,025 Pokémon</span>
+            </div>
+            <h2 className={styles.cardTitle}>Poké Connections</h2>
+            <p className={styles.cardDesc}>
+              Sort 16 Pokémon into 4 hidden groups of 4. Each group shares one trait —
+              type, generation, color, habitat, or evolution stage — that the rest of the board doesn&apos;t!
+            </p>
+            <Link href="/games/pokeconnections" className={styles.playBtn}>
+              Play Game
+            </Link>
+          </div>
+        </div>
+
+        {/* Game Card: Higher/Lower Streak */}
+        <div className={styles.card}>
+          <div className={`${styles.cardVisual} ${styles.pokemonVisual}`}>
+            <span className={styles.nerdleIcon}>📈</span>
+          </div>
+          <div className={styles.cardContent}>
+            <div className={styles.tags}>
+              <span className={styles.tag}>Daily 10 Match</span>
+              <span className={styles.tag}>Infinite Mode</span>
+              <span className={styles.tag}>Pokémon &amp; LoL</span>
+            </div>
+            <h2 className={styles.cardTitle}>Higher / Lower Streak</h2>
+            <p className={styles.cardDesc}>
+              Compare weight, height, attack range, power, and release dates. Is Wailord heavier than Steelix? Does Vayne outrange Caitlyn?
+            </p>
+            <Link href="/games/higherlower" className={styles.playBtn}>
+              Play Game
+            </Link>
+          </div>
+        </div>
       </div>
     </div>
   );

@@ -379,7 +379,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "29",
-    "name": "Nidoran-f",
+    "name": "Nidoran♀",
     "gen": 1,
     "type1": "poison",
     "type2": "",
@@ -418,7 +418,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "32",
-    "name": "Nidoran-m",
+    "name": "Nidoran♂",
     "gen": 1,
     "type1": "poison",
     "type2": "",
@@ -1588,7 +1588,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "122",
-    "name": "Mr-mime",
+    "name": "Mr. Mime",
     "gen": 1,
     "type1": "psychic",
     "type2": "fairy",
@@ -3252,7 +3252,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "250",
-    "name": "Ho-oh",
+    "name": "Ho-Oh",
     "gen": 2,
     "type1": "fire",
     "type2": "flying",
@@ -5020,7 +5020,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "386",
-    "name": "Deoxys-normal",
+    "name": "Deoxys",
     "gen": 3,
     "type1": "psychic",
     "type2": "",
@@ -5371,7 +5371,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "413",
-    "name": "Wormadam-plant",
+    "name": "Wormadam",
     "gen": 4,
     "type1": "bug",
     "type2": "grass",
@@ -5709,7 +5709,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "439",
-    "name": "Mime-jr",
+    "name": "Mime Jr.",
     "gen": 4,
     "type1": "psychic",
     "type2": "fairy",
@@ -6164,7 +6164,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "474",
-    "name": "Porygon-z",
+    "name": "Porygon-Z",
     "gen": 4,
     "type1": "normal",
     "type2": "",
@@ -6333,7 +6333,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "487",
-    "name": "Giratina-altered",
+    "name": "Giratina",
     "gen": 4,
     "type1": "ghost",
     "type2": "dragon",
@@ -6398,7 +6398,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "492",
-    "name": "Shaymin-land",
+    "name": "Shaymin",
     "gen": 4,
     "type1": "grass",
     "type2": "",
@@ -7152,7 +7152,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "550",
-    "name": "Basculin-red-striped",
+    "name": "Basculin",
     "gen": 5,
     "type1": "water",
     "type2": "",
@@ -7217,7 +7217,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "555",
-    "name": "Darmanitan-standard",
+    "name": "Darmanitan",
     "gen": 5,
     "type1": "fire",
     "type2": "",
@@ -7698,7 +7698,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "592",
-    "name": "Frillish-male",
+    "name": "Frillish",
     "gen": 5,
     "type1": "water",
     "type2": "ghost",
@@ -7711,7 +7711,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "593",
-    "name": "Jellicent-male",
+    "name": "Jellicent",
     "gen": 5,
     "type1": "water",
     "type2": "ghost",
@@ -8335,7 +8335,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "641",
-    "name": "Tornadus-incarnate",
+    "name": "Tornadus",
     "gen": 5,
     "type1": "flying",
     "type2": "",
@@ -8348,7 +8348,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "642",
-    "name": "Thundurus-incarnate",
+    "name": "Thundurus",
     "gen": 5,
     "type1": "electric",
     "type2": "flying",
@@ -8387,7 +8387,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "645",
-    "name": "Landorus-incarnate",
+    "name": "Landorus",
     "gen": 5,
     "type1": "ground",
     "type2": "flying",
@@ -8413,7 +8413,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "647",
-    "name": "Keldeo-ordinary",
+    "name": "Keldeo",
     "gen": 5,
     "type1": "water",
     "type2": "fighting",
@@ -8426,7 +8426,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "648",
-    "name": "Meloetta-aria",
+    "name": "Meloetta",
     "gen": 5,
     "type1": "normal",
     "type2": "psychic",
@@ -8686,7 +8686,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "668",
-    "name": "Pyroar-male",
+    "name": "Pyroar",
     "gen": 6,
     "type1": "fire",
     "type2": "normal",
@@ -8816,7 +8816,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "678",
-    "name": "Meowstic-male",
+    "name": "Meowstic",
     "gen": 6,
     "type1": "psychic",
     "type2": "",
@@ -8855,7 +8855,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "681",
-    "name": "Aegislash-shield",
+    "name": "Aegislash",
     "gen": 6,
     "type1": "steel",
     "type2": "ghost",
@@ -9232,7 +9232,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "710",
-    "name": "Pumpkaboo-average",
+    "name": "Pumpkaboo",
     "gen": 6,
     "type1": "ghost",
     "type2": "grass",
@@ -9245,7 +9245,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "711",
-    "name": "Gourgeist-average",
+    "name": "Gourgeist",
     "gen": 6,
     "type1": "ghost",
     "type2": "grass",
@@ -9336,7 +9336,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "718",
-    "name": "Zygarde-50",
+    "name": "Zygarde",
     "gen": 6,
     "type1": "dragon",
     "type2": "ground",
@@ -9635,7 +9635,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "741",
-    "name": "Oricorio-baile",
+    "name": "Oricorio",
     "gen": 7,
     "type1": "fire",
     "type2": "flying",
@@ -9687,7 +9687,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "745",
-    "name": "Lycanroc-midday",
+    "name": "Lycanroc",
     "gen": 7,
     "type1": "rock",
     "type2": "",
@@ -9700,7 +9700,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "746",
-    "name": "Wishiwashi-solo",
+    "name": "Wishiwashi",
     "gen": 7,
     "type1": "water",
     "type2": "",
@@ -10038,7 +10038,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "772",
-    "name": "Type-null",
+    "name": "Type: Null",
     "gen": 7,
     "type1": "normal",
     "type2": "",
@@ -10064,7 +10064,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "774",
-    "name": "Minior-red-meteor",
+    "name": "Minior",
     "gen": 7,
     "type1": "rock",
     "type2": "flying",
@@ -10116,7 +10116,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "778",
-    "name": "Mimikyu-disguised",
+    "name": "Mimikyu",
     "gen": 7,
     "type1": "ghost",
     "type2": "fairy",
@@ -10207,7 +10207,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "785",
-    "name": "Tapu-koko",
+    "name": "Tapu Koko",
     "gen": 7,
     "type1": "electric",
     "type2": "fairy",
@@ -10220,7 +10220,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "786",
-    "name": "Tapu-lele",
+    "name": "Tapu Lele",
     "gen": 7,
     "type1": "psychic",
     "type2": "fairy",
@@ -10233,7 +10233,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "787",
-    "name": "Tapu-bulu",
+    "name": "Tapu Bulu",
     "gen": 7,
     "type1": "grass",
     "type2": "fairy",
@@ -10246,7 +10246,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "788",
-    "name": "Tapu-fini",
+    "name": "Tapu Fini",
     "gen": 7,
     "type1": "water",
     "type2": "fairy",
@@ -11039,7 +11039,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "849",
-    "name": "Toxtricity-amped",
+    "name": "Toxtricity",
     "gen": 8,
     "type1": "electric",
     "type2": "poison",
@@ -11260,7 +11260,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "866",
-    "name": "Mr-rime",
+    "name": "Mr. Rime",
     "gen": 8,
     "type1": "ice",
     "type2": "psychic",
@@ -11377,7 +11377,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "875",
-    "name": "Eiscue-ice",
+    "name": "Eiscue",
     "gen": 8,
     "type1": "ice",
     "type2": "",
@@ -11390,7 +11390,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "876",
-    "name": "Indeedee-male",
+    "name": "Indeedee",
     "gen": 8,
     "type1": "psychic",
     "type2": "normal",
@@ -11403,7 +11403,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "877",
-    "name": "Morpeko-full-belly",
+    "name": "Morpeko",
     "gen": 8,
     "type1": "electric",
     "type2": "dark",
@@ -11598,7 +11598,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "892",
-    "name": "Urshifu-single-strike",
+    "name": "Urshifu",
     "gen": 8,
     "type1": "fighting",
     "type2": "dark",
@@ -11728,7 +11728,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "902",
-    "name": "Basculegion-male",
+    "name": "Basculegion",
     "gen": 8,
     "type1": "water",
     "type2": "ghost",
@@ -11767,7 +11767,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "905",
-    "name": "Enamorus-incarnate",
+    "name": "Enamorus",
     "gen": 8,
     "type1": "fairy",
     "type2": "flying",
@@ -11910,7 +11910,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "916",
-    "name": "Oinkologne-male",
+    "name": "Oinkologne",
     "gen": 9,
     "type1": "normal",
     "type2": "",
@@ -12027,7 +12027,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "925",
-    "name": "Maushold-family-of-four",
+    "name": "Maushold",
     "gen": 9,
     "type1": "normal",
     "type2": "",
@@ -12105,7 +12105,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "931",
-    "name": "Squawkabilly-green-plumage",
+    "name": "Squawkabilly",
     "gen": 9,
     "type1": "normal",
     "type2": "flying",
@@ -12534,7 +12534,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "964",
-    "name": "Palafin-zero",
+    "name": "Palafin",
     "gen": 9,
     "type1": "water",
     "type2": "",
@@ -12716,7 +12716,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "978",
-    "name": "Tatsugiri-curly",
+    "name": "Tatsugiri",
     "gen": 9,
     "type1": "dragon",
     "type2": "water",
@@ -12768,7 +12768,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "982",
-    "name": "Dudunsparce-two-segment",
+    "name": "Dudunsparce",
     "gen": 9,
     "type1": "normal",
     "type2": "",
@@ -12794,7 +12794,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "984",
-    "name": "Great-tusk",
+    "name": "Great Tusk",
     "gen": 9,
     "type1": "ground",
     "type2": "fighting",
@@ -12807,7 +12807,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "985",
-    "name": "Scream-tail",
+    "name": "Scream Tail",
     "gen": 9,
     "type1": "fairy",
     "type2": "psychic",
@@ -12820,7 +12820,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "986",
-    "name": "Brute-bonnet",
+    "name": "Brute Bonnet",
     "gen": 9,
     "type1": "grass",
     "type2": "dark",
@@ -12833,7 +12833,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "987",
-    "name": "Flutter-mane",
+    "name": "Flutter Mane",
     "gen": 9,
     "type1": "ghost",
     "type2": "fairy",
@@ -12846,7 +12846,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "988",
-    "name": "Slither-wing",
+    "name": "Slither Wing",
     "gen": 9,
     "type1": "bug",
     "type2": "fighting",
@@ -12859,7 +12859,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "989",
-    "name": "Sandy-shocks",
+    "name": "Sandy Shocks",
     "gen": 9,
     "type1": "electric",
     "type2": "ground",
@@ -12872,7 +12872,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "990",
-    "name": "Iron-treads",
+    "name": "Iron Treads",
     "gen": 9,
     "type1": "ground",
     "type2": "steel",
@@ -12885,7 +12885,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "991",
-    "name": "Iron-bundle",
+    "name": "Iron Bundle",
     "gen": 9,
     "type1": "ice",
     "type2": "water",
@@ -12898,7 +12898,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "992",
-    "name": "Iron-hands",
+    "name": "Iron Hands",
     "gen": 9,
     "type1": "fighting",
     "type2": "electric",
@@ -12911,7 +12911,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "993",
-    "name": "Iron-jugulis",
+    "name": "Iron Jugulis",
     "gen": 9,
     "type1": "dark",
     "type2": "flying",
@@ -12924,7 +12924,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "994",
-    "name": "Iron-moth",
+    "name": "Iron Moth",
     "gen": 9,
     "type1": "fire",
     "type2": "poison",
@@ -12937,7 +12937,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "995",
-    "name": "Iron-thorns",
+    "name": "Iron Thorns",
     "gen": 9,
     "type1": "rock",
     "type2": "electric",
@@ -13015,7 +13015,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "1001",
-    "name": "Wo-chien",
+    "name": "Wo-Chien",
     "gen": 9,
     "type1": "dark",
     "type2": "grass",
@@ -13028,7 +13028,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "1002",
-    "name": "Chien-pao",
+    "name": "Chien-Pao",
     "gen": 9,
     "type1": "dark",
     "type2": "ice",
@@ -13041,7 +13041,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "1003",
-    "name": "Ting-lu",
+    "name": "Ting-Lu",
     "gen": 9,
     "type1": "dark",
     "type2": "ground",
@@ -13054,7 +13054,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "1004",
-    "name": "Chi-yu",
+    "name": "Chi-Yu",
     "gen": 9,
     "type1": "dark",
     "type2": "fire",
@@ -13067,7 +13067,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "1005",
-    "name": "Roaring-moon",
+    "name": "Roaring Moon",
     "gen": 9,
     "type1": "dragon",
     "type2": "dark",
@@ -13080,7 +13080,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "1006",
-    "name": "Iron-valiant",
+    "name": "Iron Valiant",
     "gen": 9,
     "type1": "fairy",
     "type2": "fighting",
@@ -13119,7 +13119,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "1009",
-    "name": "Walking-wake",
+    "name": "Walking Wake",
     "gen": 9,
     "type1": "water",
     "type2": "dragon",
@@ -13132,7 +13132,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "1010",
-    "name": "Iron-leaves",
+    "name": "Iron Leaves",
     "gen": 9,
     "type1": "grass",
     "type2": "psychic",
@@ -13262,7 +13262,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "1020",
-    "name": "Gouging-fire",
+    "name": "Gouging Fire",
     "gen": 9,
     "type1": "fire",
     "type2": "dragon",
@@ -13275,7 +13275,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "1021",
-    "name": "Raging-bolt",
+    "name": "Raging Bolt",
     "gen": 9,
     "type1": "electric",
     "type2": "dragon",
@@ -13288,7 +13288,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "1022",
-    "name": "Iron-boulder",
+    "name": "Iron Boulder",
     "gen": 9,
     "type1": "rock",
     "type2": "psychic",
@@ -13301,7 +13301,7 @@ export const pokemonData: Pokemon[] = [
   },
   {
     "id": "1023",
-    "name": "Iron-crown",
+    "name": "Iron Crown",
     "gen": 9,
     "type1": "steel",
     "type2": "psychic",

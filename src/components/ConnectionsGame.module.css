@@ -1,0 +1,495 @@
+/* ============ Loading ============ */
+.loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 80px 24px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid rgba(139, 92, 246, 0.2);
+  border-top-color: #8b5cf6;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ============ Layout ============ */
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.dashboardHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  background: rgba(20, 20, 25, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 18px 20px;
+}
+
+.dashboardTopRow,
+.dashboardBottomRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.modeToggle {
+  display: flex;
+  gap: 8px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+  padding: 4px;
+}
+
+.modeBtn {
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.modeBtn:hover {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.modeBtnActive {
+  background: rgba(139, 92, 246, 0.25);
+  color: #c4b5fd;
+}
+
+.statsRow {
+  display: flex;
+  gap: 12px;
+}
+
+.statBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+  padding: 8px 16px;
+}
+
+.statLabel {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.statVal {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.dots {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  min-height: 1.05rem;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  transition: background 0.3s ease;
+}
+
+.dotFull {
+  background: #8b5cf6;
+}
+
+.actionBtns {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* ============ Buttons ============ */
+.btn {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 9px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.secondaryBtn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.primaryBtn {
+  background: rgba(139, 92, 246, 0.25);
+  border-color: rgba(139, 92, 246, 0.5);
+  color: #c4b5fd;
+}
+
+.primaryBtn:hover:not(:disabled) {
+  background: rgba(139, 92, 246, 0.4);
+}
+
+.submitBtn {
+  background: #8b5cf6;
+  border-color: #8b5cf6;
+  color: #fff;
+  padding: 9px 26px;
+}
+
+.submitBtn:hover:not(:disabled) {
+  background: #7c3aed;
+}
+
+/* ============ Instructions ============ */
+.instructions {
+  background: rgba(139, 92, 246, 0.07);
+  border: 1px solid rgba(139, 92, 246, 0.2);
+  border-radius: 16px;
+  padding: 18px 22px;
+}
+
+.instructionsTitle {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #c4b5fd;
+  margin-bottom: 10px;
+}
+
+.instructionsList {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-left: 18px;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* ============ Solved groups ============ */
+.solvedStack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.groupBar {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  border-radius: 12px;
+  padding: 12px 18px;
+  border: 1px solid;
+  animation: revealPop 0.35s ease-out;
+}
+
+@keyframes revealPop {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.diff0 {
+  background: rgba(224, 192, 74, 0.14);
+  border-color: rgba(224, 192, 74, 0.45);
+}
+.diff0 .groupLabel {
+  color: #e6cd62;
+}
+
+.diff1 {
+  background: rgba(121, 179, 86, 0.14);
+  border-color: rgba(121, 179, 86, 0.45);
+}
+.diff1 .groupLabel {
+  color: #93c76f;
+}
+
+.diff2 {
+  background: rgba(90, 141, 214, 0.14);
+  border-color: rgba(90, 141, 214, 0.45);
+}
+.diff2 .groupLabel {
+  color: #7ea9e3;
+}
+
+.diff3 {
+  background: rgba(168, 111, 214, 0.14);
+  border-color: rgba(168, 111, 214, 0.45);
+}
+.diff3 .groupLabel {
+  color: #c093e6;
+}
+
+.groupBarMissed {
+  opacity: 0.65;
+}
+
+.missedTag {
+  font-weight: 500;
+  font-style: italic;
+  opacity: 0.8;
+}
+
+.groupLabel {
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.groupNames {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* ============ Tile grid ============ */
+.tilesGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 72px;
+  padding: 8px 6px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  line-height: 1.25;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+}
+
+.tileImage {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  image-rendering: pixelated;
+  pointer-events: none;
+}
+
+.tileName {
+  word-break: break-word;
+}
+
+.tile:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.tile:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.tile:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+
+.tileSelected {
+  background: rgba(139, 92, 246, 0.35);
+  border-color: #8b5cf6;
+  color: #fff;
+}
+
+.tileShake {
+  animation: shake 0.45s ease;
+}
+
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-5px);
+  }
+  40% {
+    transform: translateX(5px);
+  }
+  60% {
+    transform: translateX(-4px);
+  }
+  80% {
+    transform: translateX(4px);
+  }
+}
+
+/* ============ Message + controls ============ */
+.messageSlot {
+  display: flex;
+  justify-content: center;
+  min-height: 24px;
+}
+
+.message {
+  background: rgba(255, 255, 255, 0.9);
+  color: #18181b;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 4px 14px;
+  border-radius: 999px;
+  animation: revealPop 0.25s ease-out;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* ============ Modal ============ */
+.modalContent {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.emojiGrid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.emojiRow {
+  font-size: 1.3rem;
+  line-height: 1.3;
+  letter-spacing: 2px;
+}
+
+.statsGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: rgba(0, 0, 0, 0.25);
+  border-radius: 12px;
+  padding: 14px 18px;
+}
+
+.modalStatLine {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.modalStatLine strong {
+  color: #fff;
+}
+
+.shareSection {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.shareBtn {
+  border: 1px solid rgba(139, 92, 246, 0.5);
+  background: rgba(139, 92, 246, 0.2);
+  color: #c4b5fd;
+  font-size: 0.9rem;
+  font-weight: 700;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.shareBtn:hover {
+  background: rgba(139, 92, 246, 0.35);
+}
+
+.copiedText {
+  font-size: 0.82rem;
+  color: #93c76f;
+  font-weight: 600;
+}
+
+.modalResetBtn {
+  border: none;
+  background: #8b5cf6;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.modalResetBtn:hover {
+  background: #7c3aed;
+}
+
+@media (max-width: 560px) {
+  .tile {
+    min-height: 60px;
+    font-size: 0.68rem;
+  }
+
+  .tileImage {
+    width: 32px;
+    height: 32px;
+  }
+
+  .dashboardTopRow,
+  .dashboardBottomRow {
+    justify-content: center;
+  }
+}

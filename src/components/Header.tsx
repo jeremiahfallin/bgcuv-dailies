@@ -23,7 +23,8 @@ export function Header() {
           {[
             { href: '/games/pokewordle', label: 'PokéWordle' },
             { href: '/games/lolwordle', label: 'LoLWordle' },
-            { href: '/games/lolconnections', label: 'Connections' },
+            { href: '/games/lolconnections', label: 'LoL Connections' },
+            { href: '/games/pokeconnections', label: 'Poké Connections' },
           ].map(({ href, label }) => (
             <Link
               key={href}

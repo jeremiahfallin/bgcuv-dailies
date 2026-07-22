@@ -5,19 +5,65 @@ import { Pokemon, pokemonData } from '@/data/pokemon';
 import { PokemonSearch } from './PokemonSearch';
 import { GuessedRow } from './GuessedRow';
 import { DialogModal } from './ui/DialogModal';
+import { getItem, setItem, removeItem } from '@/lib/storage';
 import styles from './PokemonGame.module.css';
+
+const STORAGE_KEY = 'bgcuv:pokewordle:current';
+
+interface SavedPokemonGameState {
+  targetId: string;
+  guessIds: string[];
+  gameStatus: 'playing' | 'won' | 'lost';
+  modalOpen: boolean;
+}
 
 function randomPokemon(): Pokemon {
   return pokemonData[Math.floor(Math.random() * pokemonData.length)];
 }
 
 export default function PokemonGameBoard() {
-  const [target, setTarget] = React.useState<Pokemon>(randomPokemon);
-  const [guesses, setGuesses] = React.useState<Pokemon[]>([]);
-  const [gameStatus, setGameStatus] = React.useState<'playing' | 'won' | 'lost'>('playing');
-  const [modalOpen, setModalOpen] = React.useState(false);
+  const [target, setTarget] = React.useState<Pokemon>(() => {
+    const saved = getItem<SavedPokemonGameState | null>(STORAGE_KEY, null);
+    if (saved && saved.targetId) {
+      const found = pokemonData.find((p) => p.id === saved.targetId);
+      if (found) return found;
+    }
+    return randomPokemon();
+  });
+
+  const [guesses, setGuesses] = React.useState<Pokemon[]>(() => {
+    const saved = getItem<SavedPokemonGameState | null>(STORAGE_KEY, null);
+    if (saved && saved.guessIds) {
+      return saved.guessIds
+        .map((id) => pokemonData.find((p) => p.id === id))
+        .filter((p): p is Pokemon => Boolean(p));
+    }
+    return [];
+  });
+
+  const [gameStatus, setGameStatus] = React.useState<'playing' | 'won' | 'lost'>(() => {
+    const saved = getItem<SavedPokemonGameState | null>(STORAGE_KEY, null);
+    return saved?.gameStatus ?? 'playing';
+  });
+
+  const [modalOpen, setModalOpen] = React.useState<boolean>(() => {
+    const saved = getItem<SavedPokemonGameState | null>(STORAGE_KEY, null);
+    return saved?.modalOpen ?? false;
+  });
+
+  // Save game state to localStorage whenever target, guesses, status, or modalOpen changes
+  React.useEffect(() => {
+    const savedState: SavedPokemonGameState = {
+      targetId: target.id,
+      guessIds: guesses.map((g) => g.id),
+      gameStatus,
+      modalOpen,
+    };
+    setItem(STORAGE_KEY, savedState);
+  }, [target.id, guesses, gameStatus, modalOpen]);
 
   const startNewGame = () => {
+    removeItem(STORAGE_KEY);
     setTarget(randomPokemon());
     setGuesses([]);
     setGameStatus('playing');
