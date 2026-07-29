@@ -24,13 +24,12 @@ export default function Home() {
           <div className={styles.cardContent}>
             <div className={styles.tags}>
               <span className={styles.tag}>1,025 Pokémon</span>
-              <span className={styles.tag}>Gen 1–9</span>
+              <span className={styles.tag}>Gen 1–9 Modes</span>
               <span className={styles.tag}>Unlimited Guesses</span>
             </div>
             <h2 className={styles.cardTitle}>PokéWordle Match</h2>
             <p className={styles.cardDesc}>
-              A Wordle-style guessing game covering all 1,025 Pokémon across Generations 1 to 9.
-              Compare types, generation, size, evolution stage, and habitat!
+              A Wordle-style guessing game covering all 1,025 Pokémon with dedicated modes for each Generation (Kanto to Paldea) or All Gens!
             </p>
             <Link href="/games/pokewordle" className={styles.playBtn}>
               Play Game

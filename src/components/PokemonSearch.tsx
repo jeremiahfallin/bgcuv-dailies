@@ -8,9 +8,10 @@ import styles from './PokemonSearch.module.css';
 interface PokemonSearchProps {
   onSelect: (pokemon: Pokemon) => void;
   excludeIds: string[];
+  pool?: Pokemon[];
 }
 
-export function PokemonSearch({ onSelect, excludeIds }: PokemonSearchProps) {
+export function PokemonSearch({ onSelect, excludeIds, pool = pokemonData }: PokemonSearchProps) {
   const [value, setValue] = React.useState<string | null>(null);
   const [inputValue, setInputValue] = React.useState('');
   const [open, setOpen] = React.useState(false);
@@ -19,8 +20,8 @@ export function PokemonSearch({ onSelect, excludeIds }: PokemonSearchProps) {
   const suggestions = React.useMemo(() => {
     const query = inputValue.trim().toLowerCase();
     
-    // Filter out already guessed Pokemon
-    const availablePokemon = pokemonData.filter(
+    // Filter out already guessed Pokemon from the active pool
+    const availablePokemon = pool.filter(
       (p) => !excludeIds.includes(p.id)
     );
 
@@ -39,12 +40,12 @@ export function PokemonSearch({ onSelect, excludeIds }: PokemonSearchProps) {
           p.type2.toLowerCase().includes(query)
       )
       .slice(0, 10); // Limit to top 10 for performance and UI
-  }, [inputValue, excludeIds]);
+  }, [inputValue, excludeIds, pool]);
 
   const handleValueChange = (newValue: string | null) => {
     setValue(newValue);
     if (newValue) {
-      const selectedPokemon = pokemonData.find((p) => p.id === newValue);
+      const selectedPokemon = pool.find((p) => p.id === newValue) || pokemonData.find((p) => p.id === newValue);
       if (selectedPokemon) {
         onSelect(selectedPokemon);
       }
